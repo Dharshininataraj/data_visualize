@@ -1,0 +1,11 @@
+OrderID,OrderDate,Region,Category,SubCategory,CustomerName,Sales,Quantity
+CA-2019-10001,2019-01-05,West,Furniture,Chairs,John Doe,250,2
+CA-2019-10002,2019-02-11,East,Technology,Phones,Jane Smith,480,1
+CA-2019-10003,2019-02-18,South,Office Supplies,Paper,Michael Adams,60,5
+CA-2019-10004,2019-03-02,Central,Furniture,Tables,Emily White,320,1
+CA-2019-10005,2019-03-22,West,Technology,Laptops,David Lee,1200,1
+CA-2019-10006,2019-04-15,East,Office Supplies,Binders,Alice Tan,90,3
+CA-2019-10007,2019-05-03,South,Furniture,Chairs,Raj Kumar,270,2
+CA-2019-10008,2019-05-27,Central,Technology,Accessories,Meera Singh,150,4
+CA-2019-10009,2019-06-10,West,Office Supplies,Storage,Kevin Brown,200,3
+CA-2019-10010,2019-06-29,East,Furniture,Bookcases,Sarah Lee,350,1
